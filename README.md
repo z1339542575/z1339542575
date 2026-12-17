@@ -18,10 +18,6 @@
 <table>
   <tr>
     <td width="42%" align="center" valign="top">
-      <img src="https://avatars.githubusercontent.com/u/30970646?v=4&s=180" width="120" alt="zzjjxx avatar" />
-      <h3>zzjjxx</h3>
-      <p><a href="https://github.com/z1339542575">@z1339542575</a></p>
-      <p>AI Agent Developer</p>
 <pre>
              .---------------.
           .-'  .---------.    '-.
